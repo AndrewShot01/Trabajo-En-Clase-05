@@ -1,0 +1,8 @@
+﻿@baseUrl = http://localhost:5080
+
+GET {{baseUrl}}/api/automoviles/1
+X-Fuente-Datos: json
+
+###
+GET {{baseUrl}}/api/ingresos/1
+X-Fuente-Datos: postgres

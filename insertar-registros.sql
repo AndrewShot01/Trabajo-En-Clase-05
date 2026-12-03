@@ -1,0 +1,25 @@
+﻿-- PostgreSQL: ejecutar únicamente en el esquema user_07.
+BEGIN TRANSACTION;
+INSERT INTO user_07."PRQAutomoviles" ("Id","Color","Anio","Fabricante","Tipo") VALUES (1,'Rojo',2020,'Toyota','sedán');
+INSERT INTO user_07."PRQAutomoviles" ("Id","Color","Anio","Fabricante","Tipo") VALUES (2,'Azul',2022,'Suzuki','4x4');
+INSERT INTO user_07."PRQAutomoviles" ("Id","Color","Anio","Fabricante","Tipo") VALUES (3,'Negro',2019,'Honda','moto');
+INSERT INTO user_07."PRQAutomoviles" ("Id","Color","Anio","Fabricante","Tipo") VALUES (4,'Blanco',2024,'Nissan','sedán');
+INSERT INTO user_07."PRQAutomoviles" ("Id","Color","Anio","Fabricante","Tipo") VALUES (5,'Rojo oscuro',2018,'Toyota','4x4');
+INSERT INTO user_07."PRQParqueos" ("Id","Provincia","Nombre","PrecioPorHora") VALUES (1,'San José','Central',1200);
+INSERT INTO user_07."PRQParqueos" ("Id","Provincia","Nombre","PrecioPorHora") VALUES (2,'Heredia','Las Flores',900);
+INSERT INTO user_07."PRQIngresosAutomoviles" ("Consecutivo","IdParqueo","IdAutomovil","Entrada","Salida") VALUES (1,2,1,'2026-10-01T08:00:00','2026-10-01T08:45:00');
+INSERT INTO user_07."PRQIngresosAutomoviles" ("Consecutivo","IdParqueo","IdAutomovil","Entrada","Salida") VALUES (2,1,2,'2026-10-02T08:00:00','2026-10-02T09:30:00');
+INSERT INTO user_07."PRQIngresosAutomoviles" ("Consecutivo","IdParqueo","IdAutomovil","Entrada","Salida") VALUES (3,2,3,'2026-10-03T08:00:00','2026-10-03T10:15:00');
+INSERT INTO user_07."PRQIngresosAutomoviles" ("Consecutivo","IdParqueo","IdAutomovil","Entrada","Salida") VALUES (4,1,4,'2026-10-04T08:00:00','2026-10-04T11:00:00');
+INSERT INTO user_07."PRQIngresosAutomoviles" ("Consecutivo","IdParqueo","IdAutomovil","Entrada","Salida") VALUES (5,2,5,'2026-10-05T08:00:00','2026-10-05T11:45:00');
+INSERT INTO user_07."PRQIngresosAutomoviles" ("Consecutivo","IdParqueo","IdAutomovil","Entrada","Salida") VALUES (6,1,1,'2026-10-06T08:00:00','2026-10-06T12:30:00');
+INSERT INTO user_07."PRQIngresosAutomoviles" ("Consecutivo","IdParqueo","IdAutomovil","Entrada","Salida") VALUES (7,2,2,'2026-10-07T08:00:00','2026-10-07T13:15:00');
+INSERT INTO user_07."PRQIngresosAutomoviles" ("Consecutivo","IdParqueo","IdAutomovil","Entrada","Salida") VALUES (8,1,3,'2026-10-08T08:00:00','2026-10-08T14:00:00');
+INSERT INTO user_07."PRQIngresosAutomoviles" ("Consecutivo","IdParqueo","IdAutomovil","Entrada","Salida") VALUES (9,2,4,'2026-10-09T08:00:00','2026-10-09T14:45:00');
+INSERT INTO user_07."PRQIngresosAutomoviles" ("Consecutivo","IdParqueo","IdAutomovil","Entrada","Salida") VALUES (10,1,5,'2026-10-10T08:00:00','2026-10-10T15:30:00');
+INSERT INTO user_07."PRQIngresosAutomoviles" ("Consecutivo","IdParqueo","IdAutomovil","Entrada","Salida") VALUES (11,2,1,'2026-10-11T08:00:00','2026-10-11T16:15:00');
+INSERT INTO user_07."PRQIngresosAutomoviles" ("Consecutivo","IdParqueo","IdAutomovil","Entrada","Salida") VALUES (12,1,2,'2026-10-12T08:00:00','2026-10-12T17:00:00');
+INSERT INTO user_07."PRQIngresosAutomoviles" ("Consecutivo","IdParqueo","IdAutomovil","Entrada","Salida") VALUES (13,2,3,'2026-10-13T08:00:00','2026-10-13T17:45:00');
+INSERT INTO user_07."PRQIngresosAutomoviles" ("Consecutivo","IdParqueo","IdAutomovil","Entrada","Salida") VALUES (14,1,4,'2026-10-14T08:00:00',NULL);
+INSERT INTO user_07."PRQIngresosAutomoviles" ("Consecutivo","IdParqueo","IdAutomovil","Entrada","Salida") VALUES (15,2,5,'2026-10-15T08:00:00',NULL);
+COMMIT;
