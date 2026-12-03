@@ -11,10 +11,12 @@ public sealed class ApiException(int estado, string mensaje) : Exception(mensaje
 public sealed class ParqueoApi(HttpClient http, IOptionsSnapshot<ParqueoOpciones> opciones)
 {
     public string Fuente(bool consulta = false) => consulta ? opciones.Value.FuenteConsultas : opciones.Value.FuenteMantenimiento;
-    async Task<HttpResponseMessage> Enviar(HttpMethod metodo, string ruta, bool consulta, object? datos = null)
+    public string FuenteGraficas => opciones.Value.FuenteGraficas;
+    public string HubUrl => new Uri(new Uri(opciones.Value.BaseUrl), "hubs/estadisticas").ToString();
+    async Task<HttpResponseMessage> Enviar(HttpMethod metodo, string ruta, bool consulta, object? datos = null, string? fuente = null)
     {
         using var req = new HttpRequestMessage(metodo, ruta);
-        req.Headers.Add("X-Fuente-Datos", Fuente(consulta));
+        req.Headers.Add("X-Fuente-Datos", fuente ?? Fuente(consulta));
         if (datos != null) req.Content = JsonContent.Create(datos);
         HttpResponseMessage respuesta;
         try { respuesta = await http.SendAsync(req); }
@@ -50,4 +52,9 @@ public sealed class ParqueoApi(HttpClient http, IOptionsSnapshot<ParqueoOpciones
     public async Task Crear(AutomovilFormulario datos) { using var r = await Enviar(HttpMethod.Post, "api/automoviles", false, datos); }
     public async Task Actualizar(int id, AutomovilFormulario datos) { using var r = await Enviar(HttpMethod.Put, $"api/automoviles/{id}", false, datos); }
     public async Task Borrar(int id) { using var r = await Enviar(HttpMethod.Delete, $"api/automoviles/{id}", false); }
+    public async Task<JsonElement> Graficas(string ruta)
+    {
+        using var respuesta = await Enviar(HttpMethod.Get, "api/estadisticas" + ruta, true, fuente: FuenteGraficas);
+        return await respuesta.Content.ReadFromJsonAsync<JsonElement>();
+    }
 }

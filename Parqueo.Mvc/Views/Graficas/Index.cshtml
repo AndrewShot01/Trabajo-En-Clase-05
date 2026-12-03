@@ -1,0 +1,29 @@
+@{ ViewData["Title"] = "Monitoreo de parqueos"; }
+<link rel="stylesheet" href="~/css/graficas.css" asp-append-version="true" />
+<section id="monitor" data-fuente="@ViewData["Fuente"]" data-hub="@ViewData["HubUrl"]">
+    <div class="monitor-heading"><div><p class="eyebrow">ESTADÍSTICAS DEL PARQUEO</p><h1>Movimiento en tiempo real</h1><p class="intro">Consulta el flujo por hora y observa cómo cambia durante el día.</p></div>
+        <div class="status-stack"><span id="conexion" class="status-pill">Conectando SignalR…</span><span class="source-tag">Fuente de datos: <strong>@ViewData["Fuente"]</strong></span></div></div>
+    <form id="filtros" class="filter-panel">
+        <div><label for="provincia">Provincia</label><select id="provincia" required disabled><option>Cargando…</option></select></div>
+        <div><label for="parqueo">Parqueo</label><select id="parqueo" required disabled><option>Selecciona provincia</option></select></div>
+        <div><label for="fecha">Fecha de consulta</label><input id="fecha" type="date" required min="0001-01-02" max="9999-12-30" /></div>
+        <fieldset><legend>Monitorear</legend><div class="radio-options"><label><input type="radio" name="movimiento" value="entradas" checked /> Entradas</label><label><input type="radio" name="movimiento" value="salidas" /> Salidas</label></div></fieldset>
+        <button id="consultar" type="submit" disabled>Consultar</button>
+    </form>
+    <p id="error" class="notice error" role="alert" hidden></p>
+    <div class="result-heading"><div><h2 id="titulo-consulta">Preparando consulta</h2><p id="detalle-consulta">Horas locales de Costa Rica (UTC−06:00).</p></div><p id="actualizacion" role="status" aria-live="polite"></p></div>
+    <div id="sin-datos" class="empty-message" hidden>No hay movimientos para esta fecha. Las 24 horas se muestran en cero.</div>
+    <div class="charts-grid">
+        <article class="chart-card"><div class="card-heading"><div><span class="eyebrow">TODOS LOS VEHÍCULOS</span><h3>Flujo total</h3></div><strong class="chart-total" id="total">0</strong></div><div class="canvas-wrap"><canvas id="grafica-total" role="img" aria-label="Total de vehículos por hora"></canvas></div><p class="chart-note">Línea · movimiento por hora</p></article>
+        <article class="chart-card"><div class="card-heading"><div><span class="eyebrow">DESGLOSE POR TIPO</span><h3>Sedán</h3></div><strong class="chart-total" id="sedan">0</strong></div><div class="canvas-wrap"><canvas id="grafica-sedan" role="img" aria-label="Sedanes por hora"></canvas></div><p class="chart-note">Barras · vehículos tipo sedán</p></article>
+        <article class="chart-card"><div class="card-heading"><div><span class="eyebrow">DESGLOSE POR TIPO</span><h3>4×4</h3></div><strong class="chart-total" id="cuatroPorCuatro">0</strong></div><div class="canvas-wrap"><canvas id="grafica-cuatroPorCuatro" role="img" aria-label="Vehículos 4x4 por hora"></canvas></div><p class="chart-note">Área · vehículos de doble tracción</p></article>
+        <article class="chart-card"><div class="card-heading"><div><span class="eyebrow">TIPOS RESTANTES</span><h3>Otros vehículos</h3></div><strong class="chart-total" id="otros">0</strong></div><div class="canvas-wrap"><canvas id="grafica-otros" role="img" aria-label="Otros vehículos por hora"></canvas></div><p class="chart-note">Barras · motos y restantes tipos</p></article>
+    </div>
+    <details class="hourly-table"><summary>Ver detalle de las 24 horas</summary><div class="table-wrap"><table><thead><tr><th>Hora</th><th>Total</th><th>Sedán</th><th>4×4</th><th>Otros</th></tr></thead><tbody id="filas-horas"></tbody></table></div></details>
+    <p class="monitor-footnote">Total = sedán + 4×4 + otros. Las consultas de hoy reciben cambios registrados mediante la API; las fechas anteriores se consultan como histórico.</p>
+</section>
+@section Scripts {
+    <script src="~/lib/chart/chart.umd.min.js" asp-append-version="true"></script>
+    <script src="~/lib/signalr/signalr.min.js" asp-append-version="true"></script>
+    <script src="~/js/graficas.js" asp-append-version="true"></script>
+}

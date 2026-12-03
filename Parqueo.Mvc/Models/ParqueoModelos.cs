@@ -40,4 +40,5 @@ public class ParqueoOpciones
     public string BaseUrl { get; set; } = "http://localhost:5080/";
     public string FuenteMantenimiento { get; set; } = "json";
     public string FuenteConsultas { get; set; } = "postgres";
+    public string FuenteGraficas { get; set; } = "postgres";
 }
