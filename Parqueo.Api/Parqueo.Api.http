@@ -6,3 +6,23 @@ X-Fuente-Datos: json
 ###
 GET {{baseUrl}}/api/ingresos/1
 X-Fuente-Datos: postgres
+
+### Provincias
+GET {{baseUrl}}/api/estadisticas/provincias
+X-Fuente-Datos: postgres
+
+### Parqueos de la provincia
+GET {{baseUrl}}/api/estadisticas/parqueos?provincia=San%20Jos%C3%A9
+X-Fuente-Datos: postgres
+
+### Entradas PostgreSQL
+GET {{baseUrl}}/api/estadisticas?idParqueo=1&fecha=2026-12-03&movimiento=entradas
+X-Fuente-Datos: postgres
+
+### Salidas PostgreSQL
+GET {{baseUrl}}/api/estadisticas?idParqueo=1&fecha=2026-12-03&movimiento=salidas
+X-Fuente-Datos: postgres
+
+### Entradas JSON
+GET {{baseUrl}}/api/estadisticas?idParqueo=1&fecha=2026-12-03&movimiento=entradas
+X-Fuente-Datos: json

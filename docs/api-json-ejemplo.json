@@ -1,0 +1,183 @@
+{
+  "fuente": "json",
+  "hoy": "2026-12-03",
+  "zonaHoraria": "America/Costa_Rica",
+  "datos": {
+    "idParqueo": 1,
+    "parqueo": "Central",
+    "provincia": "San José",
+    "fecha": "2026-12-03",
+    "movimiento": "entradas",
+    "horas": [
+      {
+        "hora": 0,
+        "total": 0,
+        "sedan": 0,
+        "cuatroPorCuatro": 0,
+        "otros": 0
+      },
+      {
+        "hora": 1,
+        "total": 0,
+        "sedan": 0,
+        "cuatroPorCuatro": 0,
+        "otros": 0
+      },
+      {
+        "hora": 2,
+        "total": 0,
+        "sedan": 0,
+        "cuatroPorCuatro": 0,
+        "otros": 0
+      },
+      {
+        "hora": 3,
+        "total": 0,
+        "sedan": 0,
+        "cuatroPorCuatro": 0,
+        "otros": 0
+      },
+      {
+        "hora": 4,
+        "total": 0,
+        "sedan": 0,
+        "cuatroPorCuatro": 0,
+        "otros": 0
+      },
+      {
+        "hora": 5,
+        "total": 0,
+        "sedan": 0,
+        "cuatroPorCuatro": 0,
+        "otros": 0
+      },
+      {
+        "hora": 6,
+        "total": 1,
+        "sedan": 1,
+        "cuatroPorCuatro": 0,
+        "otros": 0
+      },
+      {
+        "hora": 7,
+        "total": 2,
+        "sedan": 0,
+        "cuatroPorCuatro": 1,
+        "otros": 1
+      },
+      {
+        "hora": 8,
+        "total": 4,
+        "sedan": 2,
+        "cuatroPorCuatro": 1,
+        "otros": 1
+      },
+      {
+        "hora": 9,
+        "total": 2,
+        "sedan": 1,
+        "cuatroPorCuatro": 1,
+        "otros": 0
+      },
+      {
+        "hora": 10,
+        "total": 2,
+        "sedan": 1,
+        "cuatroPorCuatro": 0,
+        "otros": 1
+      },
+      {
+        "hora": 11,
+        "total": 5,
+        "sedan": 2,
+        "cuatroPorCuatro": 2,
+        "otros": 1
+      },
+      {
+        "hora": 12,
+        "total": 1,
+        "sedan": 0,
+        "cuatroPorCuatro": 1,
+        "otros": 0
+      },
+      {
+        "hora": 13,
+        "total": 2,
+        "sedan": 1,
+        "cuatroPorCuatro": 0,
+        "otros": 1
+      },
+      {
+        "hora": 14,
+        "total": 1,
+        "sedan": 1,
+        "cuatroPorCuatro": 0,
+        "otros": 0
+      },
+      {
+        "hora": 15,
+        "total": 1,
+        "sedan": 1,
+        "cuatroPorCuatro": 0,
+        "otros": 0
+      },
+      {
+        "hora": 16,
+        "total": 0,
+        "sedan": 0,
+        "cuatroPorCuatro": 0,
+        "otros": 0
+      },
+      {
+        "hora": 17,
+        "total": 0,
+        "sedan": 0,
+        "cuatroPorCuatro": 0,
+        "otros": 0
+      },
+      {
+        "hora": 18,
+        "total": 0,
+        "sedan": 0,
+        "cuatroPorCuatro": 0,
+        "otros": 0
+      },
+      {
+        "hora": 19,
+        "total": 0,
+        "sedan": 0,
+        "cuatroPorCuatro": 0,
+        "otros": 0
+      },
+      {
+        "hora": 20,
+        "total": 0,
+        "sedan": 0,
+        "cuatroPorCuatro": 0,
+        "otros": 0
+      },
+      {
+        "hora": 21,
+        "total": 0,
+        "sedan": 0,
+        "cuatroPorCuatro": 0,
+        "otros": 0
+      },
+      {
+        "hora": 22,
+        "total": 0,
+        "sedan": 0,
+        "cuatroPorCuatro": 0,
+        "otros": 0
+      },
+      {
+        "hora": 23,
+        "total": 0,
+        "sedan": 0,
+        "cuatroPorCuatro": 0,
+        "otros": 0
+      }
+    ],
+    "total": 21
+  }
+}

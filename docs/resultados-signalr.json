@@ -1,0 +1,31 @@
+{
+  "fecha": "2026-12-03",
+  "comprobaciones": 24,
+  "resultado": "OK",
+  "casos": [
+    "Handshake WebSocket de tres clientes SignalR",
+    "Suscripción JSON",
+    "Suscripción PostgreSQL",
+    "Suscripción a otro parqueo",
+    "Histórico rechazado por el hub",
+    "json: clave temporal disponible",
+    "json: API registra entrada",
+    "json: POST notifica fecha, fuente y parqueo correctos",
+    "json: API registra salida",
+    "json: PUT notifica salida",
+    "json: otra fuente no recibe cambios",
+    "json: otro parqueo no recibe cambios",
+    "json: retirar registro temporal",
+    "json: DELETE notifica corrección",
+    "postgres: clave temporal disponible",
+    "postgres: API registra entrada",
+    "postgres: POST notifica fecha, fuente y parqueo correctos",
+    "postgres: API registra salida",
+    "postgres: PUT notifica salida",
+    "postgres: otra fuente no recibe cambios",
+    "postgres: otro parqueo no recibe cambios",
+    "postgres: retirar registro temporal",
+    "postgres: DELETE notifica corrección",
+    "Dejar de observar"
+  ]
+}
